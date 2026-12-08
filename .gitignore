@@ -1,0 +1,8 @@
+probe-*.png
+v2-probe-*.png
+still-*.png
+audio.wav
+audio-v1.aac
+video-v1.mp4
+video-v2.mp4
+__pycache__/
